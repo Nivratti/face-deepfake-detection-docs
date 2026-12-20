@@ -13,7 +13,7 @@ Every analysed photo gets a score from 0 to 100 and a label. The score shows how
 <div class="df-outcomes">
 <div class="df-outcome df-outcome--ok"><div class="df-outcome__title"><span class="df-dot df-dot--ok"></span>real</div><span class="df-outcome__meta">HTTP 200 · success: true</span><p>Too little evidence of manipulation. Continue with your other checks.</p></div>
 <div class="df-outcome df-outcome--bad"><div class="df-outcome__title"><span class="df-dot df-dot--bad"></span>fake</div><span class="df-outcome__meta">HTTP 200 · success: true</span><p>The score reaches the threshold. Route the case for review.</p></div>
-<div class="df-outcome df-outcome--warn"><div class="df-outcome__title"><span class="df-dot df-dot--warn"></span>No answer</div><span class="df-outcome__meta">HTTP 4xx or 5xx · success: false</span><p>There is no decision. Follow the <a href="../../reference/errors/">error code</a>.</p></div>
+<div class="df-outcome df-outcome--warn"><div class="df-outcome__title"><span class="df-dot df-dot--warn"></span>No answer</div><span class="df-outcome__meta">HTTP 4xx or 5xx · success: false</span><p>There is no decision. Follow the <a href="../reference/errors.md">error code</a>.</p></div>
 </div>
 
 ## Read it correctly

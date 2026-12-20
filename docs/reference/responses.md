@@ -56,7 +56,7 @@ Check the HTTP status and `success` before reading the label. The values in the 
 
 <ol class="df-legend">
 <li><code>success</code> is <code>false</code>.</li>
-<li><code>error.code</code> is the value to branch on. See <a href="../errors/">all codes</a>.</li>
+<li><code>error.code</code> is the value to branch on. See <a href="errors.md">all codes</a>.</li>
 <li><code>error.message</code> explains the problem for logs. It never repeats submitted content.</li>
 <li><code>error.field</code> names the request field at fault, or is <code>null</code>.</li>
 <li><code>label</code> and <code>score</code> are <code>null</code>: there is no decision.</li>
